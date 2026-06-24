@@ -99,8 +99,42 @@ document.addEventListener('DOMContentLoaded', () => {
     modals.forEach(modal => {
       if (e.target === modal) {
         modal.style.display = 'none';
-        document.body.style.overflow = 'auto';
       }
     });
   });
+
+  // ===== CONTACT FORM AJAX SUBMISSION =====
+  const contactForm = document.querySelector('.contact-form');
+  if (contactForm) {
+    contactForm.addEventListener('submit', function(e) {
+      e.preventDefault(); // Prevent the default form redirection
+      
+      const submitBtn = contactForm.querySelector('button[type="submit"]');
+      const originalBtnText = submitBtn.innerText;
+      submitBtn.innerText = 'Sending...';
+      submitBtn.disabled = true;
+
+      const formData = new FormData(contactForm);
+
+      fetch(contactForm.action, {
+        method: 'POST',
+        body: formData,
+        headers: {
+            'Accept': 'application/json'
+        }
+      }).then(response => {
+        if (response.ok) {
+          alert('Message sent successfully! I will get back to you soon.');
+          contactForm.reset();
+        } else {
+          alert('Oops! There was a problem submitting your form.');
+        }
+      }).catch(error => {
+        alert('Oops! There was a problem submitting your form.');
+      }).finally(() => {
+        submitBtn.innerText = originalBtnText;
+        submitBtn.disabled = false;
+      });
+    });
+  }
 });
