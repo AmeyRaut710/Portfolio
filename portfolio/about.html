@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Amey Raut</title>
+    <link rel="stylesheet" href="style.css?v=2">
+    <style>
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+        @media (max-width: 992px) {
+            .about-content { grid-template-columns: 1fr; }
+        }
+        .tag-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+        .tag {
+            background: rgba(102, 252, 241, 0.1);
+            color: var(--accent);
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            border: 1px solid var(--border);
+        }
+        .timeline-item {
+            position: relative;
+            padding-left: 2rem;
+            margin-bottom: 2rem;
+            border-left: 2px solid var(--border);
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -8px;
+            top: 0;
+            width: 14px;
+            height: 14px;
+            background: var(--accent);
+            border-radius: 50%;
+        }
+        .timeline-date {
+            font-size: 0.85rem;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <div id="particles-js"></div>
+    <nav>
+        <div class="nav-brand">Amey.</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="certificates.html">Certificates</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="theme-toggle">☀️</button>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </nav>
+
+    <main class="container section">
+        <div class="page-header reveal">
+            <h1 class="page-title">About Me</h1>
+            <p class="page-subtitle">A glimpse into my background, objectives, and academic journey.</p>
+        </div>
+
+        <div class="about-content">
+            <div class="glass-card reveal">
+                <h3>Professional Profile</h3>
+                <p style="margin-bottom: 1.5rem;">I am a passionate Data Analyst and AI/ML Enthusiast, currently pursuing my B.Tech in Computer Science and Engineering. I thrive on translating complex datasets into actionable business insights and developing transparent machine learning models.</p>
+                
+                <h4>Career Objective</h4>
+                <p style="margin-bottom: 1.5rem;">To leverage my expertise in Explainable AI, Data Analytics, and predictive modeling in a challenging environment that fosters innovation and data-driven decision-making.</p>
+
+                <h4>Technical Interests</h4>
+                <p style="margin-bottom: 1rem; color: var(--text-secondary); font-size: 0.95rem;">
+                    My technical foundation is built around turning raw data into strategic assets. I am highly focused on:
+                </p>
+                <div class="tag-list" style="margin-bottom: 1.5rem;">
+                    <span class="tag">Data Analysis</span>
+                    <span class="tag">Business Analytics</span>
+                    <span class="tag">Machine Learning (ML)</span>
+                    <span class="tag">Artificial Intelligence (AI)</span>
+                </div>
+                
+                <h4>Research Interests</h4>
+                <p style="margin-bottom: 1rem; color: var(--text-secondary); font-size: 0.95rem;">
+                    Academically, I am driven to explore the intersection of AI and practical real-world applications across various data domains. My core areas of inquiry include:
+                </p>
+                <div class="tag-list">
+                    <span class="tag">Advanced Data Modeling</span>
+                    <span class="tag">Applied AI Solutions</span>
+                    <span class="tag">Data-Driven Business Strategies</span>
+                </div>
+            </div>
+
+            <div class="glass-card reveal">
+                <h3>Education</h3>
+                <div style="margin-top: 2rem;">
+                    <div class="timeline-item">
+                        <div class="timeline-date">2023 – 2027</div>
+                        <h4>B.Tech Computer Science & Engineering</h4>
+                        <p style="color: var(--text-secondary); margin-bottom: 0.5rem;">DMIHER Faculty of Engineering and Technology</p>
+                        <p><strong>GPA:</strong> 7.48</p>
+                        <p style="margin-top: 0.5rem; font-size: 0.9rem; color: var(--text-secondary);">Focusing on core computer science fundamentals, data structures, algorithms, and advanced electives in Machine Learning.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Amey Raut. Built with HTML, CSS & JavaScript.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>particlesJS("particles-js", {"particles":{"number":{"value":40},"color":{"value":"#66FCF1"},"opacity":{"value":0.3},"size":{"value":3},"line_linked":{"enable":true,"color":"#66FCF1","opacity":0.2}}});</script>
+    <script src="script.js?v=2"></script>
+</body>
+</html>

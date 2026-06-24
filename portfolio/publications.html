@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publications | Amey Raut</title>
+    <link rel="stylesheet" href="style.css?v=2">
+    <style>
+        .pub-card {
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-left: 4px solid var(--accent);
+        }
+
+        .pub-title {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+
+        .pub-meta {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.9rem;
+            color: var(--accent);
+            margin-bottom: 1.2rem;
+            font-weight: 600;
+        }
+
+        .pub-abstract {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+        }
+
+        .pub-actions {
+            display: flex;
+            gap: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="particles-js"></div>
+    <nav>
+        <div class="nav-brand">Amey.</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="publications.html" class="active">Publications</a></li>
+            <li><a href="certificates.html">Certificates</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="theme-toggle">☀️</button>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </nav>
+
+    <main class="container section">
+        <div class="page-header reveal">
+            <h1 class="page-title">Publications</h1>
+            <p class="page-subtitle">A collection of my academic research papers focusing on Explainable AI and Machine
+                Learning applications.</p>
+        </div>
+
+        <div class="publications-list">
+
+            <div class="glass-card pub-card reveal">
+                <h3 class="pub-title">Transforming Education with Data Mining: Opportunities, Applications, and
+                    Challenges</h3>
+                <div class="pub-meta">ICICT • April 2025</div>
+                <p class="pub-abstract">Accepted for presentation at the 8th International Conference on Inventive
+                    Computation Technologies (ICICT 2025) in Lalitpur, Nepal. Co-authored with Shital Hajare.</p>
+                <div class="pub-actions">
+                    <a href="https://ieeexplore.ieee.org/document/11005098" class="btn btn-secondary">View
+                        Publication</a>
+                </div>
+            </div>
+            <div class="glass-card pub-card reveal">
+                <h3 class="pub-title">XAI-Based Document Verification System for Government Services</h3>
+                <div class="pub-meta">IEEE ICMCSI • 2026</div>
+                <p class="pub-abstract">This paper presents a robust document verification system utilizing Machine
+                    Learning combined with Explainable AI. The system automates the authentication of identity documents
+                    to streamline government services while offering transparent reasoning behind its decisions.</p>
+                <div class="pub-actions">
+                    <a href="https://ieeexplore.ieee.org/document/11412546" class="btn btn-secondary">View
+                        Publication</a>
+                </div>
+            </div>
+
+            <div class="glass-card pub-card reveal">
+                <h3 class="pub-title">Customer Churn Prediction Using Machine Learning and Explainable AI</h3>
+                <div class="pub-meta">IEEE ICMCSI • 2026</div>
+                <p class="pub-abstract">We explored various classification models to accurately predict customer churn
+                    in the telecom sector. Highlighting the importance of transparency, the paper details the
+                    integration of SHAP values to provide actionable business insights from black-box models.</p>
+                <div class="pub-actions">
+                    <a href="https://ieeexplore.ieee.org/document/11412808" class="btn btn-secondary">View
+                        Publication</a>
+                </div>
+            </div>
+
+            <div class="glass-card pub-card reveal">
+                <h3 class="pub-title">Predicting Bank Customer Churn with Interpretable Machine Learning Using SHAP</h3>
+                <div class="pub-meta">ICESC • September 2025</div>
+                <p class="pub-abstract">A comprehensive study on predicting banking customer churn utilizing XGBoost and
+                    interpretable machine learning. The research emphasizes the balance between high predictive accuracy
+                    and model interpretability using SHAP techniques.</p>
+                <div class="pub-actions">
+                    <a href="https://ieeexplore.ieee.org/document/11212534" class="btn btn-secondary">View
+                        Publication</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Amey Raut. Built with HTML, CSS & JavaScript.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>particlesJS("particles-js", { "particles": { "number": { "value": 40 }, "color": { "value": "#66FCF1" }, "opacity": { "value": 0.3 }, "size": { "value": 3 }, "line_linked": { "enable": true, "color": "#66FCF1", "opacity": 0.2 } } });</script>
+    <script src="script.js?v=2"></script>
+</body>
+
+</html>

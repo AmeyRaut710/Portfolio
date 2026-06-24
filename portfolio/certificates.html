@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificates | Amey Raut</title>
+    <link rel="stylesheet" href="style.css?v=2">
+    <style>
+        .filter-controls {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        .filter-controls input {
+            padding: 0.75rem 1rem;
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            background: var(--bg-card);
+            color: var(--text-primary);
+            flex-grow: 1;
+            max-width: 300px;
+        }
+        .filter-controls select {
+            padding: 0.75rem 1rem;
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            background: var(--bg-card);
+            color: var(--text-primary);
+        }
+        .cert-card {
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+        }
+                .cert-placeholder {
+            width: 100%;
+            height: 200px;
+            background: rgba(31, 40, 51, 0.5);
+            border-radius: var(--radius);
+            margin-bottom: 1rem;
+            border: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+        }
+        .cert-placeholder svg {
+            margin-bottom: 0.5rem;
+        }
+        .cert-placeholder span {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+        .cert-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: var(--radius);
+            margin-bottom: 1rem;
+            border: 1px solid var(--border);
+        }
+        .cert-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+        .cert-meta {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+            flex-grow: 1;
+        }
+    </style>
+</head>
+<body>
+    <div id="particles-js"></div>
+    <nav>
+        <div class="nav-brand">Amey.</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="certificates.html" class="active">Certificates</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="theme-toggle">☀️</button>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </nav>
+
+    <main class="container section">
+        <div class="page-header reveal">
+            <h1 class="page-title">Certifications</h1>
+            <p class="page-subtitle">Professional certifications demonstrating my commitment to continuous learning.</p>
+        </div>
+
+        <div class="filter-controls reveal">
+            <input type="text" id="cert-search" placeholder="Search certificates...">
+            <select id="cert-category">
+                <option value="all">All Categories</option>
+                <option value="data">Data Analytics / Business</option>
+                <option value="ml">Machine Learning / AI</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+
+        <div class="grid-3" id="cert-grid">
+            <div class="glass-card cert-card reveal" data-category="data" data-title="Python for Data Science, AI & Development">
+                <iframe src="Certificate/Before%20sem5/Python%20for%20Data%20Science,%20AI%20&%20Development.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>Python for Data Science & AI</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> Data & AI</p>
+                </div>
+                <a href="Certificate/Before%20sem5/Python%20for%20Data%20Science,%20AI%20&%20Development.pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="ml" data-title="Generative AI Prompt Engineering Basics">
+                <iframe src="Certificate/Before%20sem5/Generative%20AI%20Prompt%20Engineering%20Basics.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>Generative AI Prompt Engineering</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> AI / ML</p>
+                </div>
+                <a href="Certificate/Before%20sem5/Generative%20AI%20Prompt%20Engineering%20Basics.pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="data" data-title="Deloitte Data Analytics">
+                <iframe src="Certificate/Extra/Deloitte_Data_Analytics.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>Deloitte Data Analytics</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> Data Analytics</p>
+                </div>
+                <a href="Certificate/Extra/Deloitte_Data_Analytics.pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="data" data-title="Data Labeling">
+                <iframe src="Certificate/Extra/Data_labeling.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>Data Labeling</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> Data Analytics</p>
+                </div>
+                <a href="Certificate/Extra/Data_labeling.pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="ml" data-title="Artificial Intelligence A">
+                <iframe src="Certificate/sem5/AI-A.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>Artificial Intelligence A</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> AI / ML</p>
+                </div>
+                <a href="Certificate/sem5/AI-A.pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="ml" data-title="Artificial Intelligence B">
+                <iframe src="Certificate/sem5/AI-B.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>Artificial Intelligence B</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> AI / ML</p>
+                </div>
+                <a href="Certificate/sem5/AI-B.pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="ml" data-title="Artificial Intelligence C">
+                <iframe src="Certificate/sem5/AI-C.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>Artificial Intelligence C</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> AI / ML</p>
+                </div>
+                <a href="Certificate/sem5/AI-C.pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="other" data-title="Coding for Everyone">
+                <iframe src="Certificate/Before%20sem5/Coding%20for%20Everyone.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>Coding for Everyone</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> Programming</p>
+                </div>
+                <a href="Certificate/Before%20sem5/Coding%20for%20Everyone.pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="other" data-title="Explore Engineering Job Simulation">
+                <iframe src="Certificate/Before%20sem5/Explore%20Engineering%20Job%20Simulation.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>Explore Engineering Job Simulation</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> General</p>
+                </div>
+                <a href="Certificate/Before%20sem5/Explore%20Engineering%20Job%20Simulation.pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="other" data-title="Introduction to HTML, CSS, & JavaScript">
+                <iframe src="Certificate/Before%20sem5/Introduction%20to%20HTML,%20CSS,%20&%20JavaScript.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>Intro to HTML, CSS, & JS</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> Web Development</p>
+                </div>
+                <a href="Certificate/Before%20sem5/Introduction%20to%20HTML,%20CSS,%20&%20JavaScript.pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="other" data-title="JPMorgan Software Engineering">
+                <iframe src="Certificate/Extra/JPMorgan_Software_Engineering.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>JPMorgan Software Engineering</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> Software Engineering</p>
+                </div>
+                <a href="Certificate/Extra/JPMorgan_Software_Engineering.pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="other" data-title="Introduction to Medical Software">
+                <iframe src="Certificate/Before%20sem5/Introduction%20to%20Medical%20Software.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>Intro to Medical Software</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> Medical</p>
+                </div>
+                <a href="Certificate/Before%20sem5/Introduction%20to%20Medical%20Software.pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="other" data-title="Introductory Human Physiology">
+                <iframe src="Certificate/Before%20sem5/Introductory%20Human%20Physiology.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>Introductory Human Physiology</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> Medical</p>
+                </div>
+                <a href="Certificate/Before%20sem5/Introductory%20Human%20Physiology.pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="other" data-title="Medical Terminology">
+                <iframe src="Certificate/Before%20sem5/Medical%20Terminology%20new.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>Medical Terminology</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> Medical</p>
+                </div>
+                <a href="Certificate/Before%20sem5/Medical%20Terminology%20new.pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="other" data-title="NFLQ">
+                <iframe src="Certificate/Extra/NFLQ.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>NFLQ Certificate</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> General</p>
+                </div>
+                <a href="Certificate/Extra/NFLQ.pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="other" data-title="Amey Raut Completion">
+                <iframe src="Certificate/Extra/Amey%20Raut_Completion.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>General Completion</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> General</p>
+                </div>
+                <a href="Certificate/Extra/Amey%20Raut_Completion.pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="other" data-title="AmeyRaut MOOC">
+                <iframe src="Certificate/sem5/AmeyRaut(MOOC).pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>MOOC Certificate</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> General</p>
+                </div>
+                <a href="Certificate/sem5/AmeyRaut(MOOC).pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="other" data-title="Intro">
+                <iframe src="Certificate/sem5/Intro.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>Intro Certificate</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> General</p>
+                </div>
+                <a href="Certificate/sem5/Intro.pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="other" data-title="MRI">
+                <iframe src="Certificate/sem5/MRI.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>MRI Certificate</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> Medical</p>
+                </div>
+                <a href="Certificate/sem5/MRI.pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="other" data-title="Amey Raut">
+                <img src="Certificate/sem6/Amey%20Raut.png" alt="Amey Raut Certificate" class="cert-img">
+                <h3>Amey Raut Certificate</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> General</p>
+                </div>
+                <a href="Certificate/sem6/Amey%20Raut.png" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="other" data-title="TOC-A">
+                <iframe src="Certificate/sem6/TOC-A.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>TOC-A Certificate</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> General</p>
+                </div>
+                <a href="Certificate/sem6/TOC-A.pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+            <div class="glass-card cert-card reveal" data-category="other" data-title="TOC-B">
+                <iframe src="Certificate/sem6/TOC-B.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="cert-img" frameborder="0" scrolling="no" style="pointer-events: none; overflow: hidden; background: white;"></iframe>
+                <h3>TOC-B Certificate</h3>
+                <div class="cert-meta">
+                    <p><strong>Category:</strong> General</p>
+                </div>
+                <a href="Certificate/sem6/TOC-B.pdf" target="_blank" class="btn btn-secondary">View Certificate</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Amey Raut. Built with HTML, CSS & JavaScript.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>
+        particlesJS("particles-js", {"particles":{"number":{"value":40},"color":{"value":"#66FCF1"},"opacity":{"value":0.3},"size":{"value":3},"line_linked":{"enable":true,"color":"#66FCF1","opacity":0.2}}});
+        
+        // Custom Filtering Logic
+        const searchInput = document.getElementById('cert-search');
+        const categorySelect = document.getElementById('cert-category');
+        const cards = document.querySelectorAll('.cert-card');
+
+        function filterCerts() {
+            const query = searchInput.value.toLowerCase();
+            const category = categorySelect.value;
+
+            cards.forEach(card => {
+                const title = card.getAttribute('data-title').toLowerCase();
+                const cardCat = card.getAttribute('data-category');
+                
+                const matchesSearch = title.includes(query);
+                const matchesCat = category === 'all' || category === cardCat;
+
+                if (matchesSearch && matchesCat) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        searchInput.addEventListener('keyup', filterCerts);
+        categorySelect.addEventListener('change', filterCerts);
+    </script>
+    <script src="script.js?v=2"></script>
+</body>
+</html>

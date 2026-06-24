@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amey Raut | Data Analyst & AI Engineer</title>
+    <meta name="description" content="Portfolio of Amey Raut, Data Analyst, AI/ML Enthusiast, and Researcher.">
+    <link rel="stylesheet" href="style.css?v=2">
+    <style>
+        .hero-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 600px;
+        }
+
+        .hero-image {
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            border: 4px solid var(--accent);
+            box-shadow: 0 0 30px rgba(102, 252, 241, 0.4);
+            object-fit: cover;
+        }
+
+        .hero-title {
+            font-size: 4rem;
+            line-height: 1.1;
+            margin-bottom: 1rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .stats-ribbon {
+            display: flex;
+            justify-content: space-around;
+            padding: 3rem 0;
+            background: var(--bg-card);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            margin-top: -2rem;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 2.5rem;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-item p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .preview-section {
+            margin-bottom: 4rem;
+        }
+
+        @media (max-width: 992px) {
+            .hero-section {
+                flex-direction: column;
+                justify-content: center;
+                text-align: center;
+                gap: 3rem;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .stats-ribbon {
+                flex-wrap: wrap;
+                gap: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="particles-js"></div>
+
+    <nav>
+        <div class="nav-brand">Amey.</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="certificates.html">Certificates</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="theme-toggle">☀️</button>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero-section reveal">
+            <div class="hero-content">
+                <h1 class="hero-title">Amey Raut</h1>
+                <h2 class="hero-subtitle">Data Analyst | BI Analyst | AI/ML Engineer</h2>
+                <p class="hero-desc">Passionate about leveraging data and machine learning to build transparent,
+                    explainable AI solutions. Exploring the intersection of analytics and impactful research.</p>
+                <div class="hero-buttons">
+                    <a href="DA.pdf" download="Amey_Raut_Resume.pdf" class="btn btn-primary">Download Resume</a>
+                    <a href="projects.html" class="btn btn-secondary">View Projects</a>
+                    <a href="contact.html" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <!-- Placeholder for Profile Image -->
+            <img src="me.jpeg" alt="Amey Raut" class="hero-image">
+        </section>
+    </main>
+
+    <!-- Statistics Ribbon -->
+    <div class="stats-ribbon reveal">
+        <div class="container"
+            style="display: flex; justify-content: space-around; width: 100%; flex-wrap: wrap; gap: 2rem;">
+            <div class="stat-item">
+                <h3>7+</h3>
+                <p>Projects</p>
+            </div>
+            <div class="stat-item">
+                <h3>3</h3>
+                <p>Publications</p>
+            </div>
+            <div class="stat-item">
+                <h3>3+</h3>
+                <p>Certifications</p>
+            </div>
+            <div class="stat-item">
+                <h3>2</h3>
+                <p>Internships</p>
+            </div>
+        </div>
+    </div>
+
+    <main class="container">
+        <!-- Previews -->
+        <section class="section">
+            <div class="page-header reveal">
+                <h2 class="page-title">Highlights</h2>
+                <p class="page-subtitle">A quick glimpse into my professional journey and technical expertise.</p>
+            </div>
+
+            <div class="grid-2">
+                <!-- About Preview -->
+                <div class="glass-card reveal">
+                    <h3>About Me</h3>
+                    <p style="margin-bottom: 1.5rem; color: var(--text-secondary);">I'm a B.Tech Computer Science
+                        student specializing in Data Analytics and Machine Learning, with a strong focus on Explainable
+                        AI (XAI).</p>
+                    <a href="about.html" class="btn btn-secondary">Read More</a>
+                </div>
+
+                <!-- Experience Preview -->
+                <div class="glass-card reveal">
+                    <h3>Experience</h3>
+                    <p style="margin-bottom: 1.5rem; color: var(--text-secondary);">Currently gaining experience as a
+                        Data Analyst Intern at ISRO and previously worked as a Web Development Intern.</p>
+                    <a href="experience.html" class="btn btn-secondary">View Journey</a>
+                </div>
+
+                <!-- Projects Preview -->
+                <div class="glass-card reveal">
+                    <h3>Featured Projects</h3>
+                    <ul style="list-style: none; margin-bottom: 1.5rem; color: var(--text-secondary); padding-left: 0;">
+                        <li style="margin-bottom: 0.5rem;">🔹 XAI Grievance Classification</li>
+                        <li style="margin-bottom: 0.5rem;">🔹 Smart Digital Twin Robotic Arm</li>
+                    </ul>
+                    <a href="projects.html" class="btn btn-secondary">View All Projects</a>
+                </div>
+
+                <!-- Publications Preview -->
+                <div class="glass-card reveal">
+                    <h3>Publications</h3>
+                    <p style="margin-bottom: 1.5rem; color: var(--text-secondary);">Authored 3 research papers focusing
+                        on Interpretable ML and Document Analytics.</p>
+                    <a href="publications.html" class="btn btn-secondary">View Publications</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Amey Raut. Built with HTML, CSS & JavaScript.</p>
+        </div>
+    </footer>
+
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>
+        particlesJS("particles-js", {
+            "particles": {
+                "number": { "value": 40, "density": { "enable": true, "value_area": 800 } },
+                "color": { "value": "#66FCF1" },
+                "shape": { "type": "circle" },
+                "opacity": { "value": 0.3, "random": false },
+                "size": { "value": 3, "random": true },
+                "line_linked": { "enable": true, "distance": 150, "color": "#66FCF1", "opacity": 0.2, "width": 1 },
+                "move": { "enable": true, "speed": 2, "direction": "none", "random": false, "straight": false, "out_mode": "out", "bounce": false }
+            },
+            "interactivity": {
+                "detect_on": "canvas",
+                "events": { "onhover": { "enable": true, "mode": "grab" }, "onclick": { "enable": true, "mode": "push" }, "resize": true },
+                "modes": { "grab": { "distance": 140, "line_linked": { "opacity": 1 } }, "push": { "particles_nb": 4 } }
+            },
+            "retina_detect": true
+        });
+    </script>
+    <script src="script.js?v=2"></script>
+</body>
+
+</html>

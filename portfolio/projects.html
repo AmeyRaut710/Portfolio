@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Amey Raut</title>
+    <link rel="stylesheet" href="style.css?v=2">
+    <style>
+        .project-card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .project-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: var(--radius);
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--border);
+        }
+
+        .project-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .project-card p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .tech-tag {
+            font-size: 0.75rem;
+            padding: 0.2rem 0.6rem;
+            background: var(--bg-base);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            color: var(--text-primary);
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(5px);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            padding: 1rem;
+        }
+
+        .modal-content {
+            background: var(--bg-base);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            width: 100%;
+            max-width: 800px;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            padding: 2.5rem;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        [data-theme="light"] .modal-content {
+            background: #fff;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            background: transparent;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--text-primary);
+            cursor: pointer;
+        }
+
+        .modal-body h2 {
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+
+        .modal-body h4 {
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 0.3rem;
+        }
+
+        .modal-body p,
+        .modal-body ul {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .modal-body ul {
+            padding-left: 1.5rem;
+        }
+
+        .modal-buttons {
+            margin-top: 2rem;
+            display: flex;
+            gap: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .modal-content {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="particles-js"></div>
+    <nav>
+        <div class="nav-brand">Amey.</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="certificates.html">Certificates</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="theme-toggle">☀️</button>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </nav>
+
+    <main class="container section">
+        <div class="page-header reveal">
+            <h1 class="page-title">Projects</h1>
+            <p class="page-subtitle">Showcasing my expertise in ML, Data Analytics, and Full-Stack Development.</p>
+        </div>
+
+        <div class="grid-3">
+            <!-- Project 1 -->
+            <div class="glass-card project-card reveal">
+                <img src="D:\portfolio_amey_raut\portfolio\project\XAI Grievance.png" alt="XAI Grievance System"
+                    class="project-img">
+                <h3>XAI Grievance Classification</h3>
+                <p>Automated categorization of user grievances with SHAP/LIME-based explainability and urgency scoring.
+                </p>
+                <div class="tech-stack">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">NLP</span>
+                    <span class="tech-tag">SHAP</span>
+                    <span class="tech-tag">XAI</span>
+                </div>
+                <button class="btn btn-secondary open-modal" data-target="modal-1" style="width: 100%;">View
+                    Details</button>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="glass-card project-card reveal">
+                <img src="D:\portfolio_amey_raut\portfolio\project\Digital.png" alt="Robotic Arm" class="project-img">
+                <h3>Smart Digital Twin – Robotic Arm</h3>
+                <p>Real-time data synchronization between a physical robotic arm and its 3D digital counterpart.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">IoT</span>
+                    <span class="tech-tag">Robotics</span>
+                    <span class="tech-tag">Digital Twin</span>
+                </div>
+                <button class="btn btn-secondary open-modal" data-target="modal-2" style="width: 100%;">View
+                    Details</button>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="glass-card project-card reveal">
+                <img src="https://via.placeholder.com/400x200" alt="Employee Attrition" class="project-img">
+                <h3>Employee Attrition Prediction</h3>
+                <p>HR analytics platform using classification models and SHAP to identify high-risk employees.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Machine Learning</span>
+                    <span class="tech-tag">Power BI</span>
+                </div>
+                <button class="btn btn-secondary open-modal" data-target="modal-3" style="width: 100%;">View
+                    Details</button>
+            </div>
+
+            <!-- Additional projects as specified -->
+            <!-- Project 4 -->
+            <div class="glass-card project-card reveal">
+                <img src="D:\portfolio_amey_raut\portfolio\project\Data Visualization.png" alt="Data Analytics System"
+                    class="project-img">
+                <h3>Data Visualization & Analytics System</h3>
+                <p>Interactive dashboard transforming raw data into actionable insights and KPIs.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Power BI</span>
+                    <span class="tech-tag">Dashboards</span>
+                </div>
+                <button class="btn btn-secondary open-modal" data-target="modal-4" style="width: 100%;">View
+                    Details</button>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="glass-card project-card reveal">
+                <img src="project/EO.png" alt="EO Platform" class="project-img">
+                <h3>EO Platform</h3>
+                <p>Earth Observation platform for processing and analyzing satellite imagery.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">Remote Sensing</span>
+                    <span class="tech-tag">GIS</span>
+                    <span class="tech-tag">Satellite Data</span>
+                </div>
+                <button class="btn btn-secondary open-modal" data-target="modal-5" style="width: 100%;">View
+                    Details</button>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="glass-card project-card reveal">
+                <img src="D:\portfolio_amey_raut\portfolio\project\Recipe Website.png" alt="Recipe Website"
+                    class="project-img">
+                <h3>Recipe Website</h3>
+                <p>Responsive frontend interface for browsing and saving recipes.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">HTML</span>
+                    <span class="tech-tag">CSS</span>
+                    <span class="tech-tag">JavaScript</span>
+                </div>
+                <button class="btn btn-secondary open-modal" data-target="modal-6" style="width: 100%;">View
+                    Details</button>
+            </div>
+
+            <!-- Project 7 -->
+            <div class="glass-card project-card reveal">
+                <img src="https://via.placeholder.com/400x200" alt="Doc Verif System" class="project-img">
+                <h3>XAI-Based Document Verification</h3>
+                <p>Automated authentication of identity documents combining OCR with ML and LIME explainability.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">Machine Learning</span>
+                    <span class="tech-tag">Explainable AI</span>
+                    <span class="tech-tag">OCR</span>
+                </div>
+                <button class="btn btn-secondary open-modal" data-target="modal-7" style="width: 100%;">View
+                    Details</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal 1 -->
+    <div id="modal-1" class="modal">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <div class="modal-body">
+                <h2>XAI Grievance Classification & Urgency Scoring</h2>
+
+                <h4>Project Overview & Problem Statement</h4>
+                <p>Managing high volumes of customer complaints manually is inefficient. This project automates the
+                    categorization of grievances while providing transparent reasoning for the model's decisions.</p>
+
+                <h4>Solution & Features</h4>
+                <ul>
+                    <li>Real-time automated categorization of multilingual text.</li>
+                    <li>Hybrid urgency scoring system.</li>
+                    <li>Post-hoc explainability via SHAP and LIME.</li>
+                </ul>
+
+                <h4>Technology Stack</h4>
+                <p>Python, NLP, Machine Learning, SHAP, LIME</p>
+
+                <h4>Results & Impact</h4>
+                <p>Improved processing speed by 80% and provided actionable insights, increasing trust in the AI
+                    system's categorization decisions.</p>
+
+                <div class="modal-buttons">
+                    <a href="https://github.com/ameyraut710/xai-grievance-classifier" target="_blank"
+                        class="btn btn-primary">GitHub Repository</a>
+                    <a href="#" class="btn btn-secondary">Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div id="modal-2" class="modal">
+        <div class="modal-content"><button class="close-modal">&times;</button>
+            <div class="modal-body">
+                <h2>Smart Digital Twin – Robotic Arm</h2>
+                <h4>Project Overview & Problem Statement</h4>
+                <p>A digital twin simulation for a robotic arm designed to monitor and control physical assets in
+                    real-time, bridging the gap between physical operations and digital analysis.</p>
+
+                <h4>Solution & Features</h4>
+                <ul>
+                    <li>Real-time synchronization between physical and digital models.</li>
+                    <li>Advanced monitoring and telemetry.</li>
+                    <li>Predictive maintenance capabilities.</li>
+                </ul>
+
+                <h4>Technology Stack</h4>
+                <p>IoT, Robotics, Digital Twin Technologies</p>
+
+                <h4>Results & Impact</h4>
+                <p>Enhanced operational visibility and reduced downtime through real-time simulation and analysis.</p>
+
+                <div class="modal-buttons">
+                    <a href="https://github.com/ameyraut710/smart-digital-twin-robotic-arm" target="_blank"
+                        class="btn btn-primary">GitHub Repository</a>
+                    <a href="#" class="btn btn-secondary">Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div id="modal-3" class="modal">
+        <div class="modal-content"><button class="close-modal">&times;</button>
+            <div class="modal-body">
+                <h2>Employee Attrition Prediction</h2>
+                <h4>Project Overview & Problem Statement</h4>
+                <p>High employee turnover can significantly impact an organization. This Explainable AI workforce
+                    analytics system was built for predicting employee retention and identifying high-risk individuals.
+                </p>
+
+                <h4>Solution & Features</h4>
+                <ul>
+                    <li>Classification models to predict attrition risk.</li>
+                    <li>Explainable AI insights to understand key drivers.</li>
+                    <li>Interactive dashboards for HR professionals.</li>
+                </ul>
+
+                <h4>Technology Stack</h4>
+                <p>Python, Machine Learning, Power BI, SHAP</p>
+
+                <h4>Results & Impact</h4>
+                <p>Empowered HR teams with actionable insights to proactively address retention, reducing potential
+                    turnover costs.</p>
+
+                <div class="modal-buttons">
+                    <a href="https://github.com/ameyraut710/Employee-Attrition-Prediction" target="_blank"
+                        class="btn btn-primary">GitHub Repository</a>
+                    <a href="#" class="btn btn-secondary">Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 4 -->
+    <div id="modal-4" class="modal">
+        <div class="modal-content"><button class="close-modal">&times;</button>
+            <div class="modal-body">
+                <h2>Data Visualization & Analytics System</h2>
+                <h4>Project Overview & Problem Statement</h4>
+                <p>An AI-powered system for dataset cleaning, insight discovery, and conversational data interaction. It
+                    simplifies the complex data preparation and analysis pipeline for business users.</p>
+
+                <h4>Solution & Features</h4>
+                <ul>
+                    <li>Automated dataset cleaning and preprocessing.</li>
+                    <li>Conversational interface for natural language queries.</li>
+                    <li>Dynamic dashboard generation for KPIs.</li>
+                </ul>
+
+                <h4>Technology Stack</h4>
+                <p>Python, Power BI, AI/ML, NLP</p>
+
+                <h4>Results & Impact</h4>
+                <p>Drastically reduced time spent on data wrangling and empowered non-technical stakeholders to interact
+                    with data seamlessly.</p>
+
+                <div class="modal-buttons">
+                    <a href="https://github.com/ameyraut710/Data-Visualization-and-Analytics-System-" target="_blank"
+                        class="btn btn-primary">GitHub Repository</a>
+                    <a href="#" class="btn btn-secondary">Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 5 -->
+    <div id="modal-5" class="modal">
+        <div class="modal-content"><button class="close-modal">&times;</button>
+            <div class="modal-body">
+                <h2>EO Platform</h2>
+                <h4>Project Overview & Problem Statement</h4>
+                <p>An Earth Observation application focusing on GeoTIFF to COG (Cloud Optimized GeoTIFF) conversions and
+                    tiling to handle large-scale satellite imagery efficiently.</p>
+
+                <h4>Solution & Features</h4>
+                <ul>
+                    <li>Automated GeoTIFF to COG conversion.</li>
+                    <li>Efficient image tiling for web-based mapping.</li>
+                    <li>Scalable processing pipeline for remote sensing data.</li>
+                </ul>
+
+                <h4>Technology Stack</h4>
+                <p>Remote Sensing, GIS, Satellite Data Processing</p>
+
+                <h4>Results & Impact</h4>
+                <p>Optimized the storage and streaming of satellite imagery, significantly improving map loading times
+                    and analysis workflows.</p>
+
+                <div class="modal-buttons">
+                    <a href="https://github.com/ameyraut710/Eo-platform" target="_blank" class="btn btn-primary">GitHub
+                        Repository</a>
+                    <a href="#" class="btn btn-secondary">Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 6 -->
+    <div id="modal-6" class="modal">
+        <div class="modal-content"><button class="close-modal">&times;</button>
+            <div class="modal-body">
+                <h2>Recipe Website</h2>
+                <h4>Project Overview & Problem Statement</h4>
+                <p>A web-based recipe application deployed on Vercel, designed to help users discover, organize, and
+                    interact with various culinary recipes.</p>
+
+                <h4>Solution & Features</h4>
+                <ul>
+                    <li>Responsive and intuitive user interface.</li>
+                    <li>Recipe search and filtering.</li>
+                    <li>Seamless deployment and fast loading times.</li>
+                </ul>
+
+                <h4>Technology Stack</h4>
+                <p>HTML, CSS, JavaScript, Vercel</p>
+
+                <h4>Results & Impact</h4>
+                <p>Created a user-friendly platform that enhances the cooking experience through easy access to
+                    organized recipe collections.</p>
+
+                <div class="modal-buttons">
+                    <a href="https://github.com/ameyraut710/Recipe_website" target="_blank"
+                        class="btn btn-primary">GitHub Repository</a>
+                    <a href="#" class="btn btn-secondary">Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 7 -->
+    <div id="modal-7" class="modal">
+        <div class="modal-content"><button class="close-modal">&times;</button>
+            <div class="modal-body">
+                <h2>XAI-Based Document Verification System</h2>
+                <h4>Project Overview & Problem Statement</h4>
+                <p>Automated authentication of identity documents combining OCR with ML and LIME explainability to
+                    prevent fraud and ensure document integrity.</p>
+
+                <h4>Solution & Features</h4>
+                <ul>
+                    <li>High-accuracy OCR for text extraction.</li>
+                    <li>Machine learning models for anomaly detection.</li>
+                    <li>LIME-based explainability for verification decisions.</li>
+                </ul>
+
+                <h4>Technology Stack</h4>
+                <p>Machine Learning, Explainable AI, OCR</p>
+
+                <h4>Results & Impact</h4>
+                <p>Increased the reliability of digital onboarding processes by providing transparent and accurate
+                    document verification.</p>
+
+                <div class="modal-buttons">
+                    <a href="https://github.com/ameyraut" target="_blank" class="btn btn-primary">GitHub Repository</a>
+                    <a href="#" class="btn btn-secondary">Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Amey Raut. Built with HTML, CSS & JavaScript.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>particlesJS("particles-js", { "particles": { "number": { "value": 40 }, "color": { "value": "#66FCF1" }, "opacity": { "value": 0.3 }, "size": { "value": 3 }, "line_linked": { "enable": true, "color": "#66FCF1", "opacity": 0.2 } } });</script>
+    <script src="script.js?v=2"></script>
+</body>
+
+</html>

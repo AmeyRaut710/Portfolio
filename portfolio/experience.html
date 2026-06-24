@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience | Amey Raut</title>
+    <link rel="stylesheet" href="style.css?v=2">
+    <style>
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 2rem;
+            height: 100%; width: 2px;
+            background: var(--border);
+        }
+        .timeline-block {
+            position: relative;
+            margin-bottom: 3rem;
+            padding-left: 4.5rem;
+        }
+        .timeline-dot {
+            position: absolute;
+            left: 1.5rem;
+            top: 1rem;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: var(--accent);
+            border: 4px solid var(--bg-base);
+        }
+        .timeline-content {
+            padding: 2rem;
+        }
+        .timeline-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.2rem;
+        }
+        .timeline-meta {
+            color: var(--accent);
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+            font-family: 'DM Sans', sans-serif;
+        }
+        .timeline-content ul {
+            padding-left: 1.5rem;
+            color: var(--text-secondary);
+        }
+        .timeline-content li {
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .timeline::before { left: 1rem; }
+            .timeline-block { padding-left: 3rem; }
+            .timeline-dot { left: 0.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <div id="particles-js"></div>
+    <nav>
+        <div class="nav-brand">Amey.</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="certificates.html">Certificates</a></li>
+            <li><a href="experience.html" class="active">Experience</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="theme-toggle">☀️</button>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </nav>
+
+    <main class="container section">
+        <div class="page-header reveal">
+            <h1 class="page-title">Professional Experience</h1>
+            <p class="page-subtitle">My journey working with cross-functional teams in high-impact environments.</p>
+        </div>
+
+        <div class="timeline">
+            <!-- ISRO -->
+            <div class="timeline-block reveal">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-content">
+                    <h3>Data Analyst Intern</h3>
+                    <div class="timeline-meta">ISRO (Indian Space Research Organisation) • Present</div>
+                    
+                    <p style="margin-bottom: 1rem; color: var(--text-secondary);">
+                        Working on the development of an Earth Observation (EO) Data Visualization and Management Platform similar to the Copernicus Browser, designed to efficiently store, manage, discover, and visualize satellite imagery.
+                    </p>
+
+                    <h4 style="color: var(--accent); margin-bottom: 0.5rem; font-size: 1.1rem;">Main Activities Performed</h4>
+                    <ul style="margin-bottom: 1.5rem;">
+                        <li><strong>GeoTIFF & COG:</strong> Studied satellite image storage and explored methods to convert GeoTIFF files into COG format for faster access and browser-based visualization.</li>
+                        <li><strong>Zarr & Xarray:</strong> Implemented chunked storage of large datasets and multidimensional data processing for band operations and analytics.</li>
+                        <li><strong>APIs & Metadata:</strong> Explored JAXA Earth API, STAC API, and pgSTAC for catalog-based data discovery and metadata indexing.</li>
+                        <li><strong>Cloud Architecture:</strong> Investigated cloud storage solutions (MinIO / AWS S3) for scalable handling of massive Earth Observation datasets.</li>
+                        <li><strong>Geospatial Technologies:</strong> Extensive research and application of GDAL, Raster Processing, and interactive map visualizations.</li>
+                    </ul>
+
+                    <h4 style="color: var(--accent); margin-bottom: 0.5rem; font-size: 1.1rem;">Project Goals</h4>
+                    <ul style="margin-bottom: 1.5rem;">
+                        <li>Develop a web-based EO Data Platform to view and analyze satellite imagery on an interactive map.</li>
+                        <li>Enable dataset searches using complex metadata filters and efficient access to cloud-stored COG datasets through modern APIs.</li>
+                    </ul>
+
+                    <h4 style="color: var(--accent); margin-bottom: 0.5rem; font-size: 1.1rem;">Technologies Used</h4>
+                    <div class="tech-stack" style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                        <span style="font-size: 0.75rem; padding: 0.2rem 0.6rem; background: var(--bg-base); border: 1px solid var(--border); border-radius: 4px;">Python</span>
+                        <span style="font-size: 0.75rem; padding: 0.2rem 0.6rem; background: var(--bg-base); border: 1px solid var(--border); border-radius: 4px;">Flask</span>
+                        <span style="font-size: 0.75rem; padding: 0.2rem 0.6rem; background: var(--bg-base); border: 1px solid var(--border); border-radius: 4px;">GDAL</span>
+                        <span style="font-size: 0.75rem; padding: 0.2rem 0.6rem; background: var(--bg-base); border: 1px solid var(--border); border-radius: 4px;">COG</span>
+                        <span style="font-size: 0.75rem; padding: 0.2rem 0.6rem; background: var(--bg-base); border: 1px solid var(--border); border-radius: 4px;">Zarr / Xarray</span>
+                        <span style="font-size: 0.75rem; padding: 0.2rem 0.6rem; background: var(--bg-base); border: 1px solid var(--border); border-radius: 4px;">STAC / pgSTAC</span>
+                        <span style="font-size: 0.75rem; padding: 0.2rem 0.6rem; background: var(--bg-base); border: 1px solid var(--border); border-radius: 4px;">JAXA API</span>
+                        <span style="font-size: 0.75rem; padding: 0.2rem 0.6rem; background: var(--bg-base); border: 1px solid var(--border); border-radius: 4px;">JS / HTML / CSS</span>
+                        <span style="font-size: 0.75rem; padding: 0.2rem 0.6rem; background: var(--bg-base); border: 1px solid var(--border); border-radius: 4px;">Docker</span>
+                        <span style="font-size: 0.75rem; padding: 0.2rem 0.6rem; background: var(--bg-base); border: 1px solid var(--border); border-radius: 4px;">AWS S3 / MinIO</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Royals Webtech -->
+            <div class="timeline-block reveal">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-content">
+                    <h3>Web Development Intern</h3>
+                    <div class="timeline-meta">Royals Webtech • Previous</div>
+                    <ul>
+                        <li>Developed fully responsive and intuitive front-end user interfaces.</li>
+                        <li>Collaborated with UI/UX designers to implement pixel-perfect web designs.</li>
+                        <li>Optimized website loading speeds and enhanced mobile-friendliness.</li>
+                        <li>Utilized HTML, CSS, JavaScript, and modern front-end frameworks to build dynamic web applications.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Amey Raut. Built with HTML, CSS & JavaScript.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>particlesJS("particles-js", {"particles":{"number":{"value":40},"color":{"value":"#66FCF1"},"opacity":{"value":0.3},"size":{"value":3},"line_linked":{"enable":true,"color":"#66FCF1","opacity":0.2}}});</script>
+    <script src="script.js?v=2"></script>
+</body>
+</html>
