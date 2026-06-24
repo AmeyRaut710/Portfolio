@@ -124,7 +124,11 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       }).then(response => {
         if (response.ok) {
-          alert('Message sent successfully! I will get back to you soon.');
+          const successModal = document.getElementById('success-modal');
+          if (successModal) {
+            successModal.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+          }
           contactForm.reset();
         } else {
           alert('Oops! There was a problem submitting your form.');
