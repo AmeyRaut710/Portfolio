@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects | Amey Raut</title>
-    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="stylesheet" href="style.css?v=5">
     <style>
         .project-card {
             display: flex;
@@ -122,11 +122,63 @@
             margin-top: 2rem;
             display: flex;
             gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .restricted-notice {
+            margin-top: 2rem;
+            padding: 1rem 1.25rem;
+            border-left: 3px solid var(--accent);
+            background: rgba(0, 245, 212, 0.06);
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+
+        .restricted-notice strong {
+            display: block;
+            color: var(--text-primary);
+            font-size: 0.95rem;
+            margin-bottom: 0.35rem;
+        }
+
+        .restricted-notice p {
+            margin-bottom: 0;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
         }
 
         @media (max-width: 768px) {
             .modal-content {
-                padding: 1.5rem;
+                padding: 2.25rem 1.25rem 1.5rem;
+                max-height: 90vh;
+                max-height: 90dvh;
+            }
+
+            .close-modal {
+                top: 0.9rem;
+                right: 1rem;
+            }
+
+            .project-card h3 {
+                font-size: 1.15rem;
+            }
+
+            .modal-body h2 {
+                font-size: 1.35rem;
+                padding-right: 1.5rem;
+            }
+        }
+
+        @media (max-width: 520px) {
+            .modal-buttons {
+                flex-direction: column;
+            }
+
+            .modal-buttons .btn {
+                width: 100%;
+            }
+
+            .project-img {
+                height: 180px;
             }
         }
     </style>
@@ -136,7 +188,15 @@
 <body>
     <div id="particles-js"></div>
     <nav>
-        <div class="nav-brand">Amey.</div>
+        <a href="index.html" class="nav-brand">
+            <svg class="brand-orbit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <circle cx="12" cy="12" r="2.2" fill="currentColor"></circle>
+                <ellipse cx="12" cy="12" rx="10" ry="4.2"></ellipse>
+                <ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(60 12 12)"></ellipse>
+                <ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(120 12 12)"></ellipse>
+            </svg>
+            <span>AMEY RAUT <span class="brand-slash">//</span> <span class="brand-sub">CSE STUDENT</span></span>
+        </a>
         <ul class="nav-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
@@ -145,25 +205,28 @@
             <li><a href="publications.html">Publications</a></li>
             <li><a href="certificates.html">Certificates</a></li>
             <li><a href="experience.html">Experience</a></li>
+            <li><a href="leadership.html">Leadership</a></li>
             <li><a href="contact.html">Contact</a></li>
         </ul>
         <div class="nav-actions">
-            <button id="theme-toggle">☀️</button>
-            <button class="menu-toggle">☰</button>
+            <a href="https://github.com/AmeyRaut710" target="_blank" rel="noopener noreferrer" class="nav-ext-link">GitHub ↗</a>
+            <a href="https://linkedin.com/in/amey-raut-6511b5315" target="_blank" rel="noopener noreferrer" class="nav-ext-link">LinkedIn ↗</a>
+            <a href="Amey_Resume.pdf" download="Amey_Raut_Resume.pdf" class="nav-resume-btn">Resume [PDF]</a>
+            <button id="theme-toggle" aria-label="Toggle theme">☀️</button>
+            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
         </div>
     </nav>
 
     <main class="container section">
         <div class="page-header reveal">
             <h1 class="page-title">Projects</h1>
-            <p class="page-subtitle">Showcasing my expertise in ML, Data Analytics, and Full-Stack Development.</p>
+            <p class="page-subtitle">Showcasing my expertise in ML And Data Analytics.</p>
         </div>
 
         <div class="grid-3">
             <!-- Project 1 -->
             <div class="glass-card project-card reveal">
-                <img src="D:\portfolio_amey_raut\portfolio\project\XAI Grievance.png" alt="XAI Grievance System"
-                    class="project-img">
+                <img src="project/XAI Grievance.png" alt="XAI Grievance System" class="project-img">
                 <h3>XAI Grievance Classification</h3>
                 <p>Automated categorization of user grievances with SHAP/LIME-based explainability and urgency scoring.
                 </p>
@@ -179,7 +242,7 @@
 
             <!-- Project 2 -->
             <div class="glass-card project-card reveal">
-                <img src="D:\portfolio_amey_raut\portfolio\project\Digital.png" alt="Robotic Arm" class="project-img">
+                <img src="project/Digital.png" alt="Robotic Arm" class="project-img">
                 <h3>Smart Digital Twin – Robotic Arm</h3>
                 <p>Real-time data synchronization between a physical robotic arm and its 3D digital counterpart.</p>
                 <div class="tech-stack">
@@ -193,7 +256,7 @@
 
             <!-- Project 3 -->
             <div class="glass-card project-card reveal">
-                <img src="https://via.placeholder.com/400x200" alt="Employee Attrition" class="project-img">
+                <img src="project/hr.png" alt="Employee Attrition" class="project-img">
                 <h3>Employee Attrition Prediction</h3>
                 <p>HR analytics platform using classification models and SHAP to identify high-risk employees.</p>
                 <div class="tech-stack">
@@ -208,8 +271,7 @@
             <!-- Additional projects as specified -->
             <!-- Project 4 -->
             <div class="glass-card project-card reveal">
-                <img src="D:\portfolio_amey_raut\portfolio\project\Data Visualization.png" alt="Data Analytics System"
-                    class="project-img">
+                <img src="project/Data Visualization.png" alt="Data Analytics System" class="project-img">
                 <h3>Data Visualization & Analytics System</h3>
                 <p>Interactive dashboard transforming raw data into actionable insights and KPIs.</p>
                 <div class="tech-stack">
@@ -237,8 +299,7 @@
 
             <!-- Project 6 -->
             <div class="glass-card project-card reveal">
-                <img src="D:\portfolio_amey_raut\portfolio\project\Recipe Website.png" alt="Recipe Website"
-                    class="project-img">
+                <img src="project/Recipe Website.png" alt="Recipe Website" class="project-img">
                 <h3>Recipe Website</h3>
                 <p>Responsive frontend interface for browsing and saving recipes.</p>
                 <div class="tech-stack">
@@ -252,13 +313,20 @@
 
             <!-- Project 7 -->
             <div class="glass-card project-card reveal">
-                <img src="https://via.placeholder.com/400x200" alt="Doc Verif System" class="project-img">
-                <h3>XAI-Based Document Verification</h3>
-                <p>Automated authentication of identity documents combining OCR with ML and LIME explainability.</p>
+                <img src="project/Dashboard.png"
+                    alt="Adaptive Context-Aware Framework for Multilingual Conversational Dashboard Generation and Modification"
+                    class="project-img">
+                <h3>Adaptive Context-Aware Framework for Multilingual Conversational Dashboard Generation and
+                    Modification
+                </h3>
+                <p>Multilingual conversational BI system to generate and modify interactive dashboards via
+                    natural-language
+                    text and voice commands.</p>
                 <div class="tech-stack">
-                    <span class="tech-tag">Machine Learning</span>
-                    <span class="tech-tag">Explainable AI</span>
-                    <span class="tech-tag">OCR</span>
+                    <span class="tech-tag">Conversational BI</span>
+                    <span class="tech-tag">Multilingual NLP</span>
+                    <span class="tech-tag">Data Visualization</span>
+                    <span class="tech-tag">Context-Aware AI</span>
                 </div>
                 <button class="btn btn-secondary open-modal" data-target="modal-7" style="width: 100%;">View
                     Details</button>
@@ -294,7 +362,8 @@
                 <div class="modal-buttons">
                     <a href="https://github.com/ameyraut710/xai-grievance-classifier" target="_blank"
                         class="btn btn-primary">GitHub Repository</a>
-                    <a href="#" class="btn btn-secondary">Live Demo</a>
+                    <a href="https://amey710minor.vercel.app?_vercel_share=fDP6PaZCPW3CPkgRMBgwbAx2trH5WgZS"
+                        class="btn btn-secondary">Live Demo</a>
                 </div>
             </div>
         </div>
@@ -325,7 +394,8 @@
                 <div class="modal-buttons">
                     <a href="https://github.com/ameyraut710/smart-digital-twin-robotic-arm" target="_blank"
                         class="btn btn-primary">GitHub Repository</a>
-                    <a href="#" class="btn btn-secondary">Live Demo</a>
+                    <a href="https://smart-digital-twin-robotic-arm-git-2e477d-ameyraut710s-projects.vercel.app/#/dashboard"
+                        class="btn btn-secondary">Live Demo</a>
                 </div>
             </div>
         </div>
@@ -358,7 +428,8 @@
                 <div class="modal-buttons">
                     <a href="https://github.com/ameyraut710/Employee-Attrition-Prediction" target="_blank"
                         class="btn btn-primary">GitHub Repository</a>
-                    <a href="#" class="btn btn-secondary">Live Demo</a>
+                    <a href="https://employee-attrition-prediction-itej.onrender.com" class="btn btn-secondary">Live
+                        Demo</a>
                 </div>
             </div>
         </div>
@@ -390,7 +461,8 @@
                 <div class="modal-buttons">
                     <a href="https://github.com/ameyraut710/Data-Visualization-and-Analytics-System-" target="_blank"
                         class="btn btn-primary">GitHub Repository</a>
-                    <a href="#" class="btn btn-secondary">Live Demo</a>
+                    <a href="https://data-visualization-and-analytics-sy.vercel.app?_vercel_share=qsTRhGtYfOBpM2b2QirqK9ylZjy3ATVa"
+                        class="btn btn-secondary">Live Demo</a>
                 </div>
             </div>
         </div>
@@ -419,10 +491,11 @@
                 <p>Optimized the storage and streaming of satellite imagery, significantly improving map loading times
                     and analysis workflows.</p>
 
-                <div class="modal-buttons">
-                    <a href="https://github.com/ameyraut710/Eo-platform" target="_blank" class="btn btn-primary">GitHub
-                        Repository</a>
-                    <a href="#" class="btn btn-secondary">Live Demo</a>
+                <div class="restricted-notice">
+                    <strong>Source Code &amp; Live Demo Restricted</strong>
+                    <p>This project was developed during my tenure at ISRO (Indian Space Research Organisation). Due to
+                        organizational confidentiality and authorization policies, the source code and live deployment
+                        cannot be made publicly available.</p>
                 </div>
             </div>
         </div>
@@ -454,7 +527,8 @@
                 <div class="modal-buttons">
                     <a href="https://github.com/ameyraut710/Recipe_website" target="_blank"
                         class="btn btn-primary">GitHub Repository</a>
-                    <a href="#" class="btn btn-secondary">Live Demo</a>
+                    <a href="https://recipe-website-virid-eta.vercel.app?_vercel_share=lvP7acBxQb5lax4NBAjaCQjhsF0bzGUZ"
+                        class="btn btn-secondary">Live Demo</a>
                 </div>
             </div>
         </div>
@@ -464,41 +538,64 @@
     <div id="modal-7" class="modal">
         <div class="modal-content"><button class="close-modal">&times;</button>
             <div class="modal-body">
-                <h2>XAI-Based Document Verification System</h2>
+                <h2>Adaptive Context-Aware Framework for Multilingual Conversational Dashboard Generation and
+                    Modification
+                </h2>
                 <h4>Project Overview & Problem Statement</h4>
-                <p>Automated authentication of identity documents combining OCR with ML and LIME explainability to
-                    prevent fraud and ensure document integrity.</p>
+                <p>Traditional dashboard creation and updating require manual configuration, making data exploration
+                    less
+                    accessible. This conversational business intelligence system allows users to generate, explore, and
+                    modify interactive dashboards using natural-language text and voice commands.</p>
 
                 <h4>Solution & Features</h4>
                 <ul>
-                    <li>High-accuracy OCR for text extraction.</li>
-                    <li>Machine learning models for anomaly detection.</li>
-                    <li>LIME-based explainability for verification decisions.</li>
+                    <li>Multilingual support for English, Hindi, Marathi, and Hinglish.</li>
+                    <li>Conversational creation of charts, KPIs, and filters from user datasets.</li>
+                    <li>Context-aware language understanding to identify intent and resolve references to existing
+                        charts.
+                    </li>
+                    <li>Direct modification of existing dashboard components without unnecessarily creating duplicates.
+                    </li>
                 </ul>
 
                 <h4>Technology Stack</h4>
-                <p>Machine Learning, Explainable AI, OCR</p>
+                <p>Conversational BI, Multilingual NLP, Context-Aware Language Understanding, Automated Data
+                    Visualization</p>
 
                 <h4>Results & Impact</h4>
-                <p>Increased the reliability of digital onboarding processes by providing transparent and accurate
-                    document verification.</p>
+                <p>Combines multilingual conversational interaction, automated data visualization, and context-aware
+                    dashboard management to make data analysis more accessible and interactive.</p>
 
                 <div class="modal-buttons">
-                    <a href="https://github.com/ameyraut" target="_blank" class="btn btn-primary">GitHub Repository</a>
-                    <a href="#" class="btn btn-secondary">Live Demo</a>
+                    <a href="https://github.com/AmeyRaut710/Multilingual-Context-Aware-Conversational-Dashboard-System"
+                        target="_blank" class="btn btn-primary">GitHub Repository</a>
+                    <a href="https://multilingual-context-aware-jdxc.onrender.com" class="btn btn-secondary">Live
+                        Demo</a>
                 </div>
             </div>
         </div>
     </div>
 
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Amey Raut. Built with HTML, CSS & JavaScript.</p>
-        </div>
-    </footer>
     <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-    <script>particlesJS("particles-js", { "particles": { "number": { "value": 40 }, "color": { "value": "#66FCF1" }, "opacity": { "value": 0.3 }, "size": { "value": 3 }, "line_linked": { "enable": true, "color": "#66FCF1", "opacity": 0.2 } } });</script>
-    <script src="script.js?v=2"></script>
+    <script>
+        particlesJS("particles-js", {
+            "particles": {
+                "number": { "value": 50, "density": { "enable": true, "value_area": 900 } },
+                "color": { "value": ["#00F5D4", "#8B5CF6", "#F1F5FF"] },
+                "opacity": { "value": 0.32, "random": true },
+                "size": { "value": 2.3, "random": true },
+                "line_linked": { "enable": true, "distance": 135, "color": "#8B5CF6", "opacity": 0.14, "width": 1 },
+                "move": { "enable": true, "speed": 0.85, "direction": "none", "random": true, "out_mode": "out" }
+            },
+            "interactivity": {
+                "detect_on": "canvas",
+                "events": { "onhover": { "enable": true, "mode": "grab" }, "resize": true },
+                "modes": { "grab": { "distance": 140, "line_linked": { "opacity": 0.3 } } }
+            },
+            "retina_detect": true
+        });
+    </script>
+    <script src="script.js?v=5"></script>
 </body>
 
 </html>

@@ -34,9 +34,31 @@ document.addEventListener('DOMContentLoaded', () => {
   const navLinks = document.querySelector('.nav-links');
 
   if (menuToggle && navLinks) {
-    menuToggle.addEventListener('click', () => {
+    menuToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
       navLinks.classList.toggle('show');
       menuToggle.innerHTML = navLinks.classList.contains('show') ? '✕' : '☰';
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('show');
+        menuToggle.innerHTML = '☰';
+      });
+    });
+
+    document.addEventListener('click', (e) => {
+      if (navLinks.classList.contains('show') && !navLinks.contains(e.target) && !menuToggle.contains(e.target)) {
+        navLinks.classList.remove('show');
+        menuToggle.innerHTML = '☰';
+      }
+    });
+
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 992 && navLinks.classList.contains('show')) {
+        navLinks.classList.remove('show');
+        menuToggle.innerHTML = '☰';
+      }
     });
   }
 
@@ -52,8 +74,8 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }, {
     root: null,
-    threshold: 0.15,
-    rootMargin: "0px 0px -50px 0px"
+    threshold: 0.05,
+    rootMargin: "0px 0px -20px 0px"
   });
 
   revealElements.forEach(el => revealObserver.observe(el));
@@ -99,8 +121,20 @@ document.addEventListener('DOMContentLoaded', () => {
     modals.forEach(modal => {
       if (e.target === modal) {
         modal.style.display = 'none';
+        document.body.style.overflow = 'auto';
       }
     });
+  });
+
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      modals.forEach(modal => {
+        if (modal.style.display === 'flex') {
+          modal.style.display = 'none';
+          document.body.style.overflow = 'auto';
+        }
+      });
+    }
   });
 
   // ===== CONTACT FORM AJAX SUBMISSION =====
